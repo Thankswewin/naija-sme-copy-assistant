@@ -1,76 +1,44 @@
 # Naija SME Copy Assistant
 
-🇳🇬 **AI-powered social media captions tailored for Nigerian small businesses**
+Demonstrates copywriting workflows for Nigerian small businesses using local templates.
 
-## Description
-The Naija SME Copy Assistant is a specialized AI tool that generates engaging social media captions specifically designed for Nigerian small businesses. It understands the local context, culture, and marketing language that resonates with Nigerian audiences.
+## Status
 
-## Features
-- 🎯 **Localized Content**: Captions crafted specifically for Nigerian markets
-- 📱 **Multi-Platform Support**: Instagram, Twitter/X, WhatsApp, TikTok optimized
-- 🏪 **Business Type Specific**: Tailored for fashion, food delivery, tech startups, salons, courses
-- 🚀 **Marketing Focused**: Conversion-oriented captions with clear CTAs
-- 💬 **Authentic Language**: Uses Nigerian slang and cultural references naturally
+**Browser-based portfolio demo.** The checked-in `script.js` uses local
+JavaScript, rules, templates or simulated responses. It does not call a hosted
+LLM API or run a trained local model.
 
-## Supported Business Types
-- Fashion Brands
-- Food Delivery Services
-- Tech Startups
-- Hair Salons
-- Online Courses
+Generated suggestions are demonstration outputs and should be reviewed manually.
 
-## Platforms Supported
-- Instagram
-- Twitter / X
-- WhatsApp Status
-- TikTok
+## Try It Locally
 
-## How to Use
-1. Select your business type
-2. Choose your target platform
-3. Describe your offer or promotion
-4. Generate 3 unique caption ideas
-5. Copy and use across your social media
+1. Clone this repository.
+2. Open `index.html` in a modern browser.
+3. Use sample or non-sensitive inputs to explore the workflow.
 
-## Technical Details
-- **Technology**: JavaScript, HTML/CSS, AI Prompt Engineering
-- **Focus**: Nigerian market localization
-- **AI Model**: Compatible with OpenAI GPT, Gemini, and other LLMs
+No npm or Python installation is required for this standalone demo.
+Some fonts or styles may load from external CDNs.
 
-## Live Demo
-Try the live demo on my portfolio: [Portfolio Link](https://yourportfolio.com)
+## Repository Layout
 
-## Getting Started
-```bash
-# Clone this repository
-git clone https://github.com/Thankswewin/naija-sme-copy-assistant.git
+| File | Purpose |
+| --- | --- |
+| `index.html` | Interface and page markup |
+| `script.js` | Local workflow and demonstration logic |
+| `style.css` | Styling |
 
-# Navigate to the project
-cd naija-sme-copy-assistant
+## Development
 
-# Open index.html in your browser
-open index.html
-```
-
-## API Integration
-To use with external AI APIs:
-1. Get your API key from OpenAI or Google
-2. Configure the API endpoint
-3. Deploy to a server for full functionality
-
-## Contributing
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## License
-This project is licensed under the MIT License.
+A real model integration would be a separate implementation. Keep provider
+credentials on a backend, never in browser JavaScript, and add appropriate
+validation and tests before using the tool with customer data.
 
 ## Author
-**Philemon Ofotan**
-- GitHub: [@Thankswewin](https://github.com/Thankswewin)
-- LinkedIn: [Philemon Ofotan](https://www.linkedin.com/in/philemon-ofotan-083266368/)
-- Email: pheelymon@gmail.com
 
-## Support
-If you find this useful, please give it a ⭐️
+[Philemon Ofotan](https://github.com/Thankswewin), founder of
+[Archyy Studio](https://archyy.live).
 
-#SupportNaijaBusiness #SME #MadeInNigeria
+## License
+
+This project is licensed under the MIT License.
+
